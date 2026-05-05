@@ -78,7 +78,7 @@ The application includes fully integrated **Swagger UI** for easy manual testing
 
 ## How to Run
 
-1. Make sure **.NET 8 SDK** and **SQL Server** are installed.
+1. Make sure **.NET 10 SDK** and **SQL Server** are installed.
 2. Clone the repository:
 ```bash
 git clone https://github.com/KonradMrugala/Smart-Ticket-Analyzer.git
